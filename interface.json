@@ -1,0 +1,9 @@
+{
+  "struct_name": "VehicleTelemetry",
+  "fields": [
+    {"name": "vehicle_id", "type": "int"},
+    {"name": "speed", "type": "float"},
+    {"name": "battery_level", "type": "int"},
+    {"name": "status_msg", "type": "string"}
+  ]
+}
